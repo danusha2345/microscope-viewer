@@ -1,0 +1,7 @@
+/target/
+/snapshots/
+/dist/
+microscope_settings.json
+*.pdb
+*.log
+*.png
